@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Página 7 - Filtro de precios</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#eef2f7;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#34495e;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.contenedor{
+    width:70%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.filtros{
+    margin-bottom:20px;
+}
+
+input{
+    padding:8px;
+    margin-right:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:8px 15px;
+    border:none;
+    border-radius:5px;
+    background:#3498db;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2980b9;
+}
+
+.lista{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}
+
+.articulo{
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    background:#f9f9f9;
+}
+
+a{
+    display:block;
+    text-align:center;
+    margin-top:30px;
+    text-decoration:none;
+    font-weight:bold;
+    color:#34495e;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Página 7</h1>
+<p>Filtro de artículos por rango de precio</p>
+</header>
+
+<div class="contenedor">
+
+<div class="filtros">
+Precio mínimo:
+<input type="number" id="min">
+
+Precio máximo:
+<input type="number" id="max">
+
+<button id="filtrar">Filtrar</button>
+</div>
+
+<div class="lista" id="listaArticulos"></div>
+
+<a href="index.html">Volver al índice</a>
+
+</div>
+
+<script src="script8.js"></script>
+
+</body>
+</html>

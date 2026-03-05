@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Página 2 - Cargar archivo</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f2f2f2;
+    margin:0;
+    padding:0;
+    text-align:center;
+}
+
+header{
+    background-color:#6a5acd;
+    color:white;
+    padding:20px;
+}
+
+.contenedor{
+    background:white;
+    width:400px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:10px 20px;
+    background:#9370db;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#483d8b;
+}
+
+#contenidoArchivo{
+    margin-top:20px;
+    padding:10px;
+    background:#eee;
+    border-radius:5px;
+    white-space:pre-wrap;
+}
+
+a{
+    display:block;
+    margin-top:20px;
+    text-decoration:none;
+    color:#6a5acd;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Página 2</h1>
+<p>Cargar archivo de texto</p>
+</header>
+
+<div class="contenedor">
+
+<input type="email" id="email" placeholder="Ingresa tu email">
+
+<input type="password" id="password" placeholder="Ingresa tu contraseña">
+
+<input type="file" id="archivo" accept=".txt">
+
+<button id="cargar">Cargar archivo</button>
+
+<h3>Contenido del archivo:</h3>
+<div id="contenidoArchivo"></div>
+
+<a href="index.html">Volver al índice</a>
+
+</div>
+
+<script src="script2.js"></script>
+
+</body>
+</html>

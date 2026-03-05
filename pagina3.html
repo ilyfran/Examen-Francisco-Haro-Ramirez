@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Página 3 - Calendario y PDF</title>
+
+<style>
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#2c3e50,#4ca1af);
+    margin:0;
+    padding:0;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+.contenedor{
+    width:600px;
+    margin:auto;
+    background:white;
+    color:black;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.3);
+}
+
+label{
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0 20px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button{
+    background:#4ca1af;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#2c3e50;
+}
+
+#visorPDF{
+    margin-top:20px;
+    width:100%;
+    height:400px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+a{
+    display:block;
+    text-align:center;
+    margin-top:20px;
+    text-decoration:none;
+    color:#2c3e50;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Página 3</h1>
+<p>Selecciona una fecha y carga un PDF</p>
+</header>
+
+<div class="contenedor">
+
+<label>Selecciona una fecha:</label>
+<input type="date" id="fecha">
+
+<label>Cargar archivo PDF:</label>
+<input type="file" id="archivoPDF" accept="application/pdf">
+
+<button id="mostrarPDF">Mostrar PDF</button>
+
+<iframe id="visorPDF"></iframe>
+
+<a href="index.html">Volver al índice</a>
+
+</div>
+
+<script src="script3.js"></script>
+
+</body>
+</html>

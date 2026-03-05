@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Página 6 - Buscador</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg,#ff9966,#ff5e62);
+    margin:0;
+    padding:0;
+}
+
+header{
+    text-align:center;
+    color:white;
+    padding:30px;
+}
+
+.contenedor{
+    width:60%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 6px 20px rgba(0,0,0,0.3);
+    text-align:center;
+}
+
+input{
+    width:70%;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    background:#ff5e62;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#e0484c;
+}
+
+.resultados{
+    margin-top:20px;
+    text-align:left;
+}
+
+iframe{
+    display:none;
+}
+
+a{
+    display:block;
+    margin-top:25px;
+    text-decoration:none;
+    color:#ff5e62;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Buscador del sitio</h1>
+<p>Busca palabras dentro de las páginas</p>
+</header>
+
+<div class="contenedor">
+
+<input type="text" id="busqueda" placeholder="Escribe una palabra...">
+<button id="buscar">Buscar</button>
+
+<div class="resultados" id="resultados"></div>
+
+<a href="index.html">Volver al índice</a>
+
+</div>
+
+<!-- Carga invisible de las páginas -->
+<iframe src="index.html" id="p1"></iframe>
+<iframe src="pagina2.html" id="p2"></iframe>
+<iframe src="pagina3.html" id="p3"></iframe>
+<iframe src="pagina4.html" id="p4"></iframe>
+<iframe src="pagina5.html" id="p5"></iframe>
+<iframe src="pagina6.html" id="p6"></iframe>
+<iframe src="pagina7.html" id="p7"></iframe>
+
+<script src="script6.js"></script>
+
+</body>
+</html>

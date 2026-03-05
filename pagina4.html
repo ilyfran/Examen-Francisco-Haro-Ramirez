@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Página 4 - Multimedia</title>
+
+<style>
+
+body{
+    font-family: Verdana, sans-serif;
+    background-color:#111;
+    color:white;
+    margin:0;
+    padding:0;
+}
+
+header{
+    text-align:center;
+    padding:25px;
+    background:#222;
+}
+
+.contenedor{
+    width:70%;
+    margin:30px auto;
+    background:#1e1e1e;
+    padding:25px;
+    border-radius:10px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input{
+    margin-top:5px;
+    margin-bottom:15px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    background:#00adb5;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#008891;
+}
+
+.vista{
+    margin-top:20px;
+    padding:15px;
+    background:#2c2c2c;
+    border-radius:8px;
+}
+
+img{
+    max-width:100%;
+    margin-top:10px;
+    border-radius:6px;
+}
+
+audio, video{
+    width:100%;
+    margin-top:10px;
+}
+
+a{
+    display:block;
+    margin-top:20px;
+    color:#00adb5;
+    text-align:center;
+    text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Página 4</h1>
+<p>Cargar contenido multimedia</p>
+</header>
+
+<div class="contenedor">
+
+<label>Selecciona un color:</label>
+<input type="color" id="color">
+
+<label>Cargar imagen:</label>
+<input type="file" id="imagen" accept="image/*">
+
+<label>Cargar audio:</label>
+<input type="file" id="audio" accept="audio/*">
+
+<label>Cargar video:</label>
+<input type="file" id="video" accept="video/*">
+
+<button id="mostrarContenido">Mostrar contenido</button>
+
+<div class="vista">
+
+<h3>Color seleccionado:</h3>
+<div id="muestraColor" style="height:50px;border-radius:6px;"></div>
+
+<h3>Imagen:</h3>
+<img id="visorImagen">
+
+<h3>Audio:</h3>
+<audio id="visorAudio" controls></audio>
+
+<h3>Video:</h3>
+<video id="visorVideo" controls></video>
+
+</div>
+
+<a href="index.html">Volver al índice</a>
+
+</div>
+
+<script src="script4.js"></script>
+
+</body>
+</html>
